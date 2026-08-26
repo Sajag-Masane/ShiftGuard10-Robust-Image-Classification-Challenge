@@ -52,24 +52,7 @@ A ResNet9-style backbone with Squeeze-and-Excitation blocks inserted into every 
 - **Cross-validation**: 5-fold Stratified K-Fold
 - **Inference**: Test-Time Augmentation (10 augmentation passes per fold), with predictions averaged across all folds and TTA passes to form the final ensemble prediction.
 
-## Repository Structure
 
-```
-.
-├── data/                  # CIFAR-10 dataset (raw / processed)
-├── notebooks/             # Exploratory analysis & experiments
-├── src/
-│   ├── augmentation.py    # Transform pipeline, Mixup, RandomErasing
-│   ├── sampler.py         # WeightedRandomSampler & class-weight utils
-│   ├── model.py           # ResNet9-SE architecture
-│   ├── train.py           # K-Fold training loop
-│   ├── inference.py       # TTA + ensemble prediction
-│   └── utils.py           # Metrics, logging, checkpointing
-├── checkpoints/           # Saved fold weights
-├── requirements.txt
-├── report/                # Paper / write-up (LaTeX source, PDF)
-└── README.md
-```
 
 ## Getting Started
 
@@ -96,13 +79,13 @@ python src/inference.py --checkpoints checkpoints/ --tta-steps 10
 
 ## Team — Group 13
 
-| Name | Roll No. | Email |
-|---|---|---|
-| Anmol Gupta | 230156 | anmolg23@iitk.ac.in |
-| Dhruv Pratap Singh | 230367 | dhruvps23@iitk.ac.in |
-| Pratik Kumar | 230781 | pratikk23@iitk.ac.in |
-| Sajag Masane | 230896 | msajag23@iitk.ac.in |
-| Vedant Dilip Bansod | 231130 | vedantdb23@iitk.ac.in |
+| Name | Roll No. | 
+|---|---|
+| Anmol Gupta | 230156 | 
+| Dhruv Pratap Singh | 230367 | 
+| Pratik Kumar | 230781 | 
+| Sajag Masane | 230896 | 
+| Vedant Dilip Bansod | 231130 | 
 
 ## References
 1. CIFAR-10 Dataset — Krizhevsky, 2009
